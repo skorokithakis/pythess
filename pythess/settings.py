@@ -151,8 +151,14 @@ MARKDOWNIFY = {
             "b",
             "u",
             "s",
+            "del",
             "br",
         ],
+        # Python-Markdown has no native ~~strikethrough~~, so we use pymdownx.tilde.
+        # Subscript is off so that single tildes in existing text ("~20 people")
+        # aren't turned into <sub>.
+        "MARKDOWN_EXTENSIONS": ["pymdownx.tilde"],
+        "MARKDOWN_EXTENSION_CONFIGS": {"pymdownx.tilde": {"subscript": False}},
     },
 }
 
