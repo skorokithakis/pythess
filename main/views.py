@@ -112,7 +112,7 @@ def splash(request):
             "color": "#ffcc3b",
         },
         {
-            "url": "https://discord.gg/U9bRsHfvBy",
+            "url": "https://discord.gg/3NqERxVR8p",
             "icon": "fa-brands fa-discord",
             "color": "#5865F2",
         },
